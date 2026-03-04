@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c66858b0bd55f0c40b29d595ed696259, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::MoleShot.Config.GameConfig
+  SessionDuration: 60
+  SwipeVelocityMultiplier: 70
+  MaxLaunchSpeed: 22
+  MinLaunchSpeed: 10
+  VerticalLaunchRatio: 0.297
+  MinSwipePixels: 30
+  RespawnDelay: 2
+  MaxFlightTime: 5
+  TrajectoryPointCount: 40
+  TrajectoryTimeStep: 0.0264
+  NormalVisibilityDuration: 4
+  NormalRiseSpeed: 5
+  NormalScoreValue: 100
+  FastVisibilityDuration: 3
+  FastRiseSpeed: 9
+  FastScoreValue: 250
+  InitialSpawnInterval: 2.5
+  MinimumSpawnInterval: 0.7
+  SpawnRateAcceleration: 0.04
+  FastMoleChance: 0.3
+  ComboStartThreshold: 2
+  ComboMultiplierStep: 0.5
+  MaxComboMultiplier: 4
